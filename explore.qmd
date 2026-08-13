@@ -12,24 +12,15 @@ Explore water quality across the watershed. Select a parameter on the map to see
 
 ## Explore the Watershed
 
-```{r}
-#| label: Load Map
-#| include: false
+<div class="wide-map">
 
-source("C:/Users/abren/Documents/IRWA Low Flow Water Quality Project/Scripts/base_map_script.R")
+<iframe src="watershed_map.html"
+        width="100%"
+        height="750"
+        style="border:none;">
+</iframe>
 
-
-```
-
-```{r}
-#| label: Show Map
-#| echo: false
-#| warning: false
-#| message: false
-
-watershed_map
-```
-
+</div>
 
 ## Summer Water-Quality Snapshot
 Quickly view the amount of sites where summer values fall outside of designated water quality thresholds.

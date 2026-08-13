@@ -181,3 +181,15 @@ img {
   max-width: 500px;
   text-align: center;
 }
+
+.wide-map {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.wide-map iframe {
+  display: block;
+  width: 100%;
+  border: none;
+}
