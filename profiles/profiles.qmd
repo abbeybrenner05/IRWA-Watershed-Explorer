@@ -1,0 +1,20 @@
+---
+title: "Overview"
+css: styles.css
+---
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-g}
+These profiles summarize monitoring conditions within broader watershed groups used for this project. Some groups combine multiple HUC12 subwatersheds to create clearer geographic and monitoring units for analysis.
+
+Select a watershed group from the sidebar to explore included monitoring sites, featured locations, watershed characteristics, water-quality summaries, and a river health index scoring card.
+:::
+:::
+
+![](irwa_2.jpeg){width=95% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Photo: Ipswich River Watershed Association —
+[Scenic Ipswich River]
+

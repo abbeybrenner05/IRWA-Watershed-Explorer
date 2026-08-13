@@ -1,0 +1,64 @@
+project:
+  type: website
+  execute-dir: project
+
+website:
+  title: "IRWA Watershed Explorer"
+
+  navbar:
+    left:
+      - href: home.qmd
+        text: Home
+
+      - text: Explore
+        menu:
+          - href: explore.qmd
+            text: Watershed Explorer
+          - href: profiles/profiles.qmd
+            text: Subwatershed Profiles
+
+      - href: trends.qmd
+        text: Trends
+
+      - text: Streamflow
+        menu:
+          - href: streamflow.qmd
+            text: Overview
+          - href: streamflow_trends.qmd
+            text: Trends
+          - href: streamflow_relationships.qmd
+            text: Relationships
+
+      - href: findings.qmd
+        text: RHI
+        
+
+  sidebar:
+    - title: "Subwatershed Profiles"
+      id: profiles
+      style: docked
+      background: light
+      contents:
+        - href: profiles/profiles.qmd
+          text: Overview
+        - href: profiles/lower_ipswich.qmd
+          text: Lower Ipswich
+        - href: profiles/middle_ipswich.qmd
+          text: Middle Ipswich
+        - href: profiles/fish_brook.qmd
+          text: Fish Brook
+        - href: profiles/upper_ipswich.qmd
+          text: Upper Ipswich
+        - href: profiles/parker_river.qmd
+          text: Parker River
+
+format:
+  html:
+    theme:
+      - cerulean
+      - brand
+    css: styles.css
+    toc: true
+
+
+

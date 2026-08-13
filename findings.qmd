@@ -1,0 +1,74 @@
+---
+title: "RHI"
+css: styles.css
+---
+
+## Understanding the River Health Index
+
+The **River Health Index** summarizes multiple water-quality indicators on a common **0–100 scale** to provide a simple overview of conditions across monitoring sites and subwatersheds.
+
+The index includes **water temperature, dissolved oxygen, dissolved oxygen saturation, specific conductance, *E. coli*, and chloride**. Each observation is converted to a health score, with higher scores representing more favorable conditions.
+
+### How Is the Index Calculated?
+
+<div class="health-steps">
+
+<div>
+<strong>1. Score</strong><br>
+Convert each water-quality measurement to a score from 0–100.
+</div>
+
+<div>
+<strong>2. Average</strong><br>
+Average observations to calculate a score for each water-quality indicator.
+</div>
+
+<div>
+<strong>3. Combine</strong><br>
+Combine indicator scores to calculate an overall River Health Score.
+</div>
+
+</div>
+
+
+### Scoring Water-Quality Conditions
+
+Each parameter is assigned a **100-point benchmark** representing favorable conditions and a **60-point reference threshold**. Values between these benchmarks are scored using **linear interpolation**, meaning that scores change gradually as conditions approach the reference threshold.
+
+For measurements that extend beyond the reference threshold, scores continue to decline at the same linear rate, with a minimum possible score of **0**.
+
+| Indicator | 100-point benchmark | 60-point reference |
+|---|:---:|:---:|
+| Water Temperature | ≤ 15°C | 28.5°C |
+| Dissolved Oxygen | ≥ 9 mg/L | 5 mg/L |
+| Dissolved Oxygen Saturation | ≥ 108% | 60% |
+| Specific Conductance | ≤ 150 µS/cm | 500 µS/cm |
+| *E. coli* | ≤ 65 | 235 |
+| Chloride | ≤ 20 mg/L | 230 mg/L |
+
+
+### From Measurements to River Health
+
+For each monitoring location, scores from individual observations are averaged for each water-quality indicator. The resulting indicator scores are then given **equal weight** and averaged to calculate the overall River Health Score.
+
+For example:
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **88** |
+| Dissolved Oxygen | **79** |
+| Dissolved Oxygen Saturation | **68** |
+| Specific Conductance | **75** |
+| *E. coli* | **76** |
+| **Overall River Health** | **77** |
+
+A higher overall score indicates that measured conditions generally fall closer to the favorable benchmarks. A lower score indicates that one or more water-quality indicators more frequently depart from those conditions.
+
+
+::: {.callout-note}
+## Interpreting the Index
+
+The River Health Index is intended as a **screening and communication tool**, not a regulatory assessment. The overall score provides a useful summary of multiple water-quality indicators, but the individual parameter scores should also be considered to understand what is driving conditions at a site or within a subwatershed.
+
+Scores may also be influenced by differences in sampling frequency, data availability, and natural variation among monitoring locations.
+:::

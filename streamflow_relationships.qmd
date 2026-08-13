@@ -1,0 +1,179 @@
+---
+title: ""
+page-layout: full
+css: styles.css
+---
+## Streamflow & Water Quality
+
+# Does streamflow relate to water quality conditions?
+These statistical analyses use Spearman Rank correlation tests to determine the magnitude and direction of the relationship between streamflow and water quality parameters.
+
+<div class="relationship-cards">
+
+<div class="relationship-card">
+
+<h3>Dissolved Oxygen</h3>
+
+<div class="rho">ρ = 0.049</div>
+
+<p class="interpretation">Weak positive association · p &gt; 0.05</p>
+
+</div>
+
+
+<div class="relationship-card">
+
+<h3>Dissolved Oxygen Saturation</h3>
+
+<div class="rho">ρ = 0.168</div>
+
+<p class="interpretation">Weak positive association · p &lt; 0.05</p>
+
+</div>
+
+
+<div class="relationship-card">
+
+<h3>Temperature</h3>
+
+<div class="rho">ρ = −0.321</div>
+
+<p class="interpretation">Moderate negative association · p &lt; 0.05</p>
+
+</div>
+
+
+<div class="relationship-card">
+
+<h3>Conductivity</h3>
+
+<div class="rho">ρ = −0.606</div>
+
+<p class="interpretation">Moderate-strong negative association · p &lt; 0.05</p>
+
+</div>
+
+
+<div class="relationship-card">
+
+<h3>E. coli</h3>
+
+<div class="rho">ρ = 0.198</div>
+
+<p class="interpretation">Weak positive association · p &lt; 0.05</p>
+
+</div>
+
+</div>
+
+### What do these relationships tell us?
+
+Streamflow was significantly associated with several water-quality
+parameters, although the strength of these relationships varied.
+Explore the plots below to see how individual observations are
+distributed and where these relationships are strongest.
+
+# <b> Explore Streamflow Relationships </b>
+
+::: {.panel-tabset}
+
+### Temperature
+<div class="wide-plot">
+<iframe src="flow_temp_plot.html"
+        width="100%"
+        height="750px"
+        style="border:none;">
+</iframe>
+</div>
+
+**Key Finding:** Temperature showed a moderate, negative association with streamflow, with lower temperatures generally occuring with higher streamflow.
+
+### Dissolved Oxygen
+
+<div class="wide-plot">
+<iframe src="flow_do_plot.html"
+        width="100%"
+        height="750px"
+        style="border:none;">
+</iframe>
+</div>
+
+**Key Finding:** Dissolved oxygen showed a weak, positive association with streamflow, where the relationship between temperature and dissolved oxygen was stronger. 
+
+### Dissolved Oxygen Saturation
+
+<div class="wide-plot">
+<iframe src="flow_do_sat_plot.html"
+        width="100%"
+        height="750px"
+        style="border:none;">
+</iframe>
+</div>
+
+**Key Finding:** Dissolved oxygen saturation showed a weak-moderate, positive association with streamflow, with higher saturation levels generally occuring with higher streamflow.
+
+### Specific Conductance
+
+<div class="wide-plot">
+<iframe src="flow_cond_plot.html"
+        width="100%"
+        height="750px"
+        style="border:none;">
+</iframe>
+</div>
+
+**Key Finding:** Specific conductance showed the highest correlation with streamflow of all parameters. This showed a moderate, negative association with streamflow, with higher conductivity values occuring at low flows. 
+
+### E. Coli
+
+<div class="wide-plot">
+<iframe src="flow_ecoli_plot.html"
+        width="100%"
+        height="750px"
+        style="border:none;">
+</iframe>
+</div>
+
+**Key Finding:** E. Coli levels showed a weak-moderate, positive association with streamflow, with higher bacteria concentrations occuring at higher flows. 
+:::
+
+![](image.jpg){width=95% fig-align="center"}
+
+<div class="photo-credit">
+
+Photo: Ipswich River Watershed Association —
+[Ipswich River Conditions](https://www.ipswichriver.org/river-conditions/)
+
+# <b> Other Explanations </b>
+
+
+<h3 class="secondary-relationship-heading">
+Temperature & Dissolved Oxygen
+</h3>
+
+<p class="secondary-relationship-intro">
+Because warmer water is known to hold less dissolved oxygen, temperature and dissolved oxygen were also compared directly.
+</p>
+
+<div class="single-relationship-wrapper">
+
+<div class="relationship-card relationship-card-single">
+
+<h3>Temperature vs. Dissolved Oxygen</h3>
+
+<div class="rho">ρ = −0.4</div>
+
+<p class="interpretation">
+Moderate negative association · p &lt; 0.05
+</p>
+
+</div>
+
+</div>
+
+### Temperature vs Dissolved Oxygen
+
+<iframe src="temp_do_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+**Key Finding:** The correlation between temperature and dissolved oxygen was stronger than that between streamflow and DO.
+```

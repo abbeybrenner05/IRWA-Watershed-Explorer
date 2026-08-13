@@ -1,0 +1,184 @@
+---
+title: "Lower Ipswich"
+toc: TRUE
+css: styles.css
+---
+The Lower Ipswich profile represents the downstream portion of the Ipswich River, leading eventually to where the river empties into the Plum Island Sound. One key feature of this portion of the river is the long-standing Ipswich Mills Dam, currently going through a lengthy permitting process for the beginning stages of removal. Controversy around this restoration project is high, but the environmental benefits towards ecosystem restoration and resiliency are clear. Find the Ipswich Mills Dam website for more information. This profile also includes the subwatershed for Howlett Brook.
+[Ipswich Mills Dam Information](https://ipswichmillsdam.com/)
+
+## Overview
+
+::: {.grid}
+::: {.g-col-12 .g-col-8}
+
+![](mills_dam_photo.jpg){width=95% fig-align="center"}
+<div class="photo-credit">
+
+Photo: Ipswich River Watershed Association —
+[Ipswich Mills Dam]
+
+</div>
+:::
+
+::: {.g-col-12 .g-col-4}
+
+### Snapshot
+- **Monitoring Sites:** 17
+- **Major Tributaries:** Miles River
+- **Smaller Tributaries:** Black Brook, Gravelly Brook, Kimball Brook
+- **Monitoring Period:** 2022 - 2026
+
+:::
+
+:::
+
+## Key Features
+
+- **Lower Ipswich River:** Downstream mainstem sites approaching the estuary
+- **Tidal influence:** Increasing tidal influence toward the lower river and estuary
+- **Tributaries:** Includes downstream tributaries and smaller contributing streams
+- **Wetlands:** Extensive freshwater and coastal wetlands, marshes, and estuarine habitat
+- **Land use:** Mix of developed areas, conservation land, wetlands, and coastal landscapes. Includes examples of anthropogenic influence and features such as Ipswich Mills Dam and Willowdale Dam.
+- **Monitoring:** Sites capturing the transition from freshwater river to tidally influenced environments
+
+## Sites Included
+### Lower Ipswich
+<iframe
+  src="lower_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+
+### Howlett Brook
+<iframe
+  src="howlett_brook_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+::: {.g-col-12 .g-col-lg-6}
+### River Health Summary
+## Lower Ipswich
+*River health classifications are described at the end of this webpage.*
+
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Lower Ipswich Health Score</div>
+<div class="health-number">68</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **91** |
+| Dissolved Oxygen | **68** |
+| Dissolved Oxygen Saturation | **62** |
+| Specific Conductance | **66** |
+| E. coli | **54** |
+
+::: {.health-takeaway}
+**Key Takeaway** For the Lower Ipswich subwatershed, temperature had the highest overall score while dissolved oxygen and specific conductance contributed to lowering the score. Overall, the conditions appear moderate. 
+:::
+
+::: {.g-col-12 .g-col-8}
+
+![](howlett_brook.jpg){width=95% fig-align="center"}
+<div class="photo-credit">
+
+Photo: Alison Colby-Campbell —
+[Howlett Brook Fish Ladder](https://www.fisheries.noaa.gov/feature-story/ipswich-and-parker-river-dam-removals-massachusetts-restore-fish-and-protect?utm_source=chatgpt.com)
+
+</div>
+:::
+
+## Howlett Brook Health Summary
+
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Howlett Brook Health Score</div>
+<div class="health-number">74</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **87** |
+| Dissolved Oxygen | **79** |
+| Dissolved Oxygen Saturation | **68** |
+| Specific Conductance | **74** |
+| E. coli | **63** |
+
+::: {.health-takeaway}
+**Key Takeaway** Howlett Brook also showed the highest score for temperature, although slightly lower than the broader Lower Ipswich Region. The final score was just slightly higher which could be due to the slightly elevated dissolved oxygen and do saturation scores. 
+:::
+## Featured Sites
+
+### Miles River at Rt. 1A (MR-1A)
+
+:::{ .grid}
+
+::: {.g-col-12 .g-col-6}
+
+![](miles_river.jpg){width=90% fig-align="center"}
+
+<div class="photo-credit">
+
+Photo: Ipswich Town Wharf —
+[Historic Ipswich](https://historicipswich.net/2023/11/24/miles-river/)
+
+</div>
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+### Site Characteristics
+
+|Characteristic|Value|
+|---|---|
+|Site ID| MR-1A |
+|Water Body| Miles River |
+|Analysis Subwatershed| Lower Ipswich |
+|% Impervious Cover| 9.9 |
+|Years| 5 (2022-2026) |
+|Samples| 110 |
+
+:::
+
+:::
+
+:::{.g-col-12 .g-col-lg-6}
+## Miles River @ Rt. 1A Health Summary
+
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Miles River @ 1A Health Score</div>
+<div class="health-number">60</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **92** |
+| Dissolved Oxygen | **41** |
+| Dissolved Oxygen Saturation | **37** |
+| Specific Conductance | **70** |
+| E. coli | **58** |
+
+::: {.health-takeaway}
+**Key Takeaway** While this Miles River site scored similarly to the overall subwawtershed region in regards to temperature, the overall score was driven much lower by decreased dissolved oxygen, do saturation, and conductivity scores indicating that this site may be facing more stress on aquatic conditions. 
+:::
+:::
+

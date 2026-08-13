@@ -1,0 +1,87 @@
+---
+title: "Water Quality "
+page-layout: full
+---
+
+![](wq_irwa.jpeg){width=95% fig-align="center"}
+
+<div class="photo-credit">
+
+Photo: Ipswich River Watershed Association —
+[Water Quality Sampling]
+
+::: {.g-col-12 .g-col-md-g}
+Explore how water quality varies by month and seasonally to visualize the times of year where the watershed is most vulnerable to factors such as high temperatures, low dissolved oxygen, or high levels of pollution.
+:::
+
+# <b> Monthly  Patterns </b>
+Explore how water quality varies by month and seasonally to visualize the times of year where the watershed is most vulnerable to factors such as high temperatures, low dissolved oxygen, or high levels of pollution.
+
+::: {.column-screen-inset}
+::: {.panel-tabset}
+
+### Temperature
+
+<iframe src="monthly_temp_plot_2026.html" width="100%" height="550px" style="border:none;"></iframe>
+
+**What to Notice:** Water temperatures follow a clear seasonal pattern, rising through spring and peaking during summer across the watershed. Monthly averages remain below the 28.5°C reference value, although summer temperatures vary among subwatersheds.
+
+### Dissolved Oxygen
+
+<iframe src="monthly_do_plot_2026.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** Dissolved oxygen varies seasonally, with lower monthly averages occurring during warmer periods in several subwatersheds. Some monthly averages fall below the 5 mg/L reference value.
+
+### Dissolved Oxygen Saturation
+
+<iframe src="monthly_do_sat_plot_2026.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** Dissolved oxygen saturation changes throughout the year and differs among subwatersheds, indicating that oxygen conditions are not uniform across the watershed.
+
+### Specific Conductance
+
+<iframe src="monthly_cond_plot_2026.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** Specific conductance differs substantially among subwatersheds, with some areas consistently showing higher values than others. These spatial differences appear stronger than a single, consistent watershed-wide seasonal pattern.
+
+### E. Coli
+<iframe src="monthly_ecoli_plot_2026.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** E. coli concentrations are highly variable across months and subwatersheds, with elevated monthly medians occurring intermittently rather than following one consistent watershed-wide seasonal pattern.
+:::
+:::
+
+# <b> Seasonal  Patterns </b>
+::: {.column-screen-inset}
+::: {.panel-tabset}
+### Temperature
+
+<iframe src="seasonal_temp_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+**What to Notice:** Summer contains the highest and most variable temperature observations. Individual measurements can exceed 28.5°C even when monthly averages remain below the reference value, highlighting localized periods of thermal stress
+
+### Dissolved Oxygen
+
+<iframe src="seasonal_do_plot.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** Low dissolved oxygen observations occur most notably during warmer conditions, with individual summer measurements falling well below 5 mg/L. Site-level observations therefore reveal periods of potential oxygen stress that may be less apparent from monthly averages alone.
+
+### Dissolved Oxygen Saturation
+
+<iframe src="seasonal_do_sat_plot.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** DO saturation varies considerably within seasons and among observations. The broad distributions reinforce the importance of examining individual sites alongside watershed-wide seasonal patterns.
+
+### Specific Conductance
+
+<iframe src="seasonal_cond_plot.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** Conductivity measurements vary widely within seasons, suggesting that location and local watershed characteristics may be important drivers of observed conditions.
+
+### E. Coli
+<iframe src="seasonal_ecoli_plot.html" width="100%" height="600px" style="border:none;"></iframe>
+
+**What to Notice:** E. coli measurements show substantial variability within seasons, including occasional high concentrations. This suggests that bacterial water quality may be influenced by shorter-term events and localized conditions rather than season alone
+:::
+:::
+```

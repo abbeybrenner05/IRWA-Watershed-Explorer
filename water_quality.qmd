@@ -1,0 +1,36 @@
+---
+title: "Water Quality Analysis"
+---
+
+Water quality is monitored via the Ipswich River Watershed Association by both staff and volunteers. Biweekly monitoring of major sites and tributaries throughout the watershed is funded in its majority by the MA Department of Environmental Protection. Riverwatch monitoring is another kind of water quality evaluation conducted by skilled and passionate volunteers. Here, these data are combined and visualized to examine various water quality parameters including temperature, dissolved oxygen levels, dissolved oxygen saturation, and conductivity, each of which play a critical role in influencing biotic conditions and aquatic habitat quality. The major focus of this page is overviewing trends over time, seasonal distributions, spatial comparisons, and relationships between water quality metrics and streamflow. 
+
+Click here below to investigate various interactive visualizations.
+
+## Explore the Data
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-g}
+### [Trends](trends.qmd) 
+
+Explore monthly and yearly changes in water temperature, dissolved oxygen, conductivity, and ecoli.
+:::
+
+::: {.g-col-12 .g-col-md-g}
+### [Seasonal Patterns](seasonal_patterns.qmd)
+
+Explore seasonal variation in water quality parameters and year-year trends in these patterns.
+:::
+
+::: {.g-col-12 .g-col-md-g}
+### [Spatial Comparisons](spatial_comparison.qmd)
+
+Explore how water quality varies amongst the subwatersheds of the Ipswich River, from upper to middle to lower, as well as the Parker River subsection, and Essex Bay. Also here, view a quick summary statistics table.
+:::
+
+::: {.g-col-12 .g-col-md-g}
+### [Relationships](relationships.qmd) 
+
+Explore covariation between variables including relationships such as those well studied, like the correlation between increasing temperature and decreasing dissolved oxygen levels.
+:::
+:::

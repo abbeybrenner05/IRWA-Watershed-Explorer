@@ -1,0 +1,29 @@
+---
+title: ""
+page-layout: full
+---
+
+# <b> Spatial Comparisons </b>
+
+These plots zoom in on spatial distributions across the watershed, comparing median, upper, and lower values of temperature, dissolved oxygen, and specific conductance across different subwatersheds. The subwatersheds were previously grouped into smaller subsections, known as the HUC12, however for clean visualization they were grouped here into slightly larger categories based on monitoring location. 
+
+
+::: {.panel-tabset}
+
+### Temperature
+
+<iframe src="spatial_temp_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+### Dissolved Oxygen
+<iframe src="spatial_do_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+### Dissolved Oxygen Saturation
+<iframe src="spatial_do_sat_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+### Specific Conductance
+<iframe src="spatial_cond_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+### E. Coli
+<iframe src="spatial_ecoli_plot.html" width="100%" height="550px" style="border:none;"></iframe>
+
+

@@ -1,0 +1,178 @@
+---
+title: "Parker River"
+toc: TRUE
+css: styles.css
+---
+
+The Parker River profile combines the subwatersheds of the Parker River Headwaters and Parker River Outlet. 
+
+## Overview
+
+::: {.grid}
+::: {.g-col-12 .g-col-8}
+
+![](Parker_River_Photo.jpg){width=95% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Photo: Ipswich River Watershed Association —
+[Parker River Refuge]
+
+</div>
+:::
+
+::: {.g-col-12 .g-col-4}
+
+### Snapshot
+- **Monitoring Sites:** 22
+- **Major Tributaries:** Mill River, Little River
+- **Monitoring Period:** 2022 - 2026
+
+:::
+
+:::
+
+## Key Features
+
+- **Parker River:** Mainstem monitoring sites, including PR09–PR11
+- **Tributaries:** Little River, Mill River, Ox Pasture Brook, and Penn Brook
+- **Tidal influence:** Lower Parker River sites are influenced by tidal conditions
+- **Wetlands:** Extensive freshwater and coastal wetland areas
+- **Land use:** Mix of residential, agricultural, forested, and wetland landscapes
+- **Monitoring:** Multiple long-term water-quality monitoring locations
+
+
+## Sites Included
+
+# Headwaters
+
+<iframe
+  src="parker_headwater_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+# Outlet
+<iframe
+  src="parker_outlet_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+::: {.g-col-12 .g-col-lg-6}
+
+### River Health Summary
+*River health classifications are described at the end of this webpage.*
+
+## Headwaters
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Parker River Headwaters Health Score</div>
+<div class="health-number">71</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **88** |
+| Dissolved Oxygen | **74** |
+| Dissolved Oxygen Saturation | **71** |
+| Specific Conductance | **83** |
+| E. coli | **38** |
+
+::: {.health-takeaway}
+**Key Takeaway** The Parker River Headwaters recieved a moderate overall health score, with the main driver decreasing the score being bacteria concerns.  
+:::
+
+
+## Outlet
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Parker River Outlet Health Score</div>
+<div class="health-number">67</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **88** |
+| Dissolved Oxygen | **73** |
+| Dissolved Oxygen Saturation | **70** |
+| Specific Conductance | **58** |
+| E. coli | **45** |
+
+::: {.health-takeaway}
+**Key Takeaway** The Parker River Outlet seems to behave similarly to the Parker Headwaters, with a moderate overall score and lower conductivity and bacteria scores.  
+:::
+:::
+
+## Featured Site
+
+### Parker River (PR11)
+
+:::{ .grid}
+
+::: {.g-col-12 .g-col-6}
+
+![](Parker_river_4.JPG){width=90% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Photo: Botteville: [Downstream Parker River from Rt. 1](https://commons.wikimedia.org/wiki/File%3AParker_river_4.JPG?utm_source=chatgpt.com)
+
+</div>
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+
+### Site Characteristics
+
+|Characteristic|Value|
+|---|---|
+|Site ID| PR11 |
+|Water Body| Parker River Outlet |
+|Subwatershed| Parker River |
+|% Impervious Cover| 21.5 |
+|Years| 4 (2022-2026) |
+|Samples| 40 |
+
+:::
+
+:::
+
+
+::: {.g-col-12 .g-col-lg-6}
+
+## Newbury Town Landing
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Parker River, Newbury Town Landing Health Score</div>
+<div class="health-number">75</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **85** |
+| Dissolved Oxygen | **74** |
+| Dissolved Oxygen Saturation | **69** |
+| Specific Conductance | **N/A** |
+| E. coli | **74** |
+
+::: {.health-takeaway}
+**Key Takeaway** PR11 had a moderate score, conductivity was excluded due to the tidal nature of the site skewing values lower.
+:::
+:::
+

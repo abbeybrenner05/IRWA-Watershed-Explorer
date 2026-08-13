@@ -1,0 +1,40 @@
+---
+title: "Streamflow Analysis"
+---
+::: {.grid}
+::: {.g-col-12 .g-col-md-g}
+Streamflow is measured both directly through IRWA staff, and through utilizing nearby U.S Geological Survey gauges which measure daily streaflow in cubic feet per second (CFS). There are 3 major gauges used by IRWA, which are the Ipswich gauge in Ipswich, MA, the South Middleton Ipswich River Gauge, and the Parker River gauge in Byfield, MA. The major site monitored through IRWA directly is Fish Brook at Mill Road in Boxford, MA.
+
+Click here below to investigate various interactive visualizations.
+:::
+:::
+
+![](stream_flow.jpg){width=95% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Photo: PIE Rivers —
+[Streamflow Monitoring at Fish Brook](https://pie-rivers.org/portfolio-item/id_7/)
+
+## Explore the Data
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-g}
+
+<a class = "btn btn-primary" href = "streamflow_trends.html" >
+Streamflow Trends → 
+</a>
+
+Visualize daily streamflow data over time.
+:::
+
+::: {.g-col-12 .g-col-md-g}
+
+<a class = "btn btn-primary" href = "streamflow_relationships.html" >
+Streamflow Relationships→ 
+</a>
+
+Explore relationships between streamflow and water quality, with featured statistical analyses.
+:::
+:::

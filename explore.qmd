@@ -1,0 +1,182 @@
+---
+title: ""
+page-layout: full
+css: styles.css
+---
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-g}
+Explore water quality across the watershed. Select a parameter on the map to see how conditions vary among monitoring sites. Summer conditions are highlighted because this period often presents greater water-quality stress.
+:::
+:::
+
+## Explore the Watershed
+
+```{r}
+#| label: Load Map
+#| include: false
+
+source("C:/Users/abren/Documents/IRWA Low Flow Water Quality Project/Scripts/base_map_script.R")
+
+
+```
+
+```{r}
+#| label: Show Map
+#| echo: false
+#| warning: false
+#| message: false
+
+watershed_map
+```
+
+
+## Summer Water-Quality Snapshot
+Quickly view the amount of sites where summer values fall outside of designated water quality thresholds.
+
+<div class="columns">
+
+<div class="column">
+
+<div class="water-card">
+
+<h3>Low DO</h3>
+
+<div class="number">10</div>
+
+<p>Sites below the selected summer dissolved oxygen threshold.</p>
+
+</div>
+
+</div>
+
+<div class="column">
+
+<div class="water-card">
+
+<h3>High Temperature</h3>
+
+<div class="number">1</div>
+
+<p>Sites above the selected temperature threshold.</p>
+
+</div>
+
+</div>
+
+<div class="column">
+
+<div class="water-card">
+
+<h3>High Conductivity</h3>
+
+<div class="number">26</div>
+
+<p>Sites showing elevated summer conductivity.</p>
+
+</div>
+
+</div>
+
+<div class="column">
+
+<div class="water-card">
+
+<h3>Elevated E. coli</h3>
+
+<div class="number">14</div>
+
+<p>Sites above the selected bacteria threshold.</p>
+
+</div>
+
+</div>
+
+</div>
+
+::: {.callout-note collapse="true"}
+## View sites flagged for low summer DO
+
+- MMB
+- IP00 
+- IP11
+- BB
+- IP18.5
+- MR-LA
+- MR-BR
+- MR-1A
+- PR02
+- PB05
+:::
+
+::: {.callout-note collapse="true"}
+## View sites flagged for high summer temperatures
+- WC-CO
+:::
+
+::: {.callout-note collapse="true"}
+## View sites flagged elevated summer conductivity
+
+- WC-CO
+- MMB
+- IP00
+- IP00.5
+- IP01
+- IP02
+- MB-62
+- MB-PS
+- IP03
+- IP3.5
+- IP06
+- IP08
+- IP10
+- IP11
+- IP12
+- IP13
+- IP14
+- IP16
+- IP19A
+- IP26
+- BB20
+- PR11
+- LR12
+- OPB18
+- RR20
+- LB
+:::
+
+::: {.callout-note collapse="true"}
+## View sites flagged elevated E. Coli levels
+
+- MMB
+- IP00 
+- FB-MR
+- MR-LA
+- KB
+- PR03
+- PB04
+- PB05
+- BB20
+- 
+:::
+### How do Subwatersheds Compare?
+
+The map provides site-level information about the average summer and concerning summer conditions. Take a look at these spatial boxplots to examine summer conditions from a subwatershed scale. Consider how summer temperature, dissolved oxygen, conductivity, and bacteria compare across portions of the watershed, pinpointing which larger regions may be more vulnerable. 
+
+::: {.column-screen-inset}
+::: {.panel-tabset}
+
+### Temperature
+<iframe src= "spatial_temp_plot_summer.html" width="100%" height="600px" style="border:none;"></iframe>
+
+### Dissolved Oxygen
+<iframe src= "spatial_do_plot_summer.html" width="100%" height="600px" style="border:none;"></iframe>
+
+### Dissolved Oxygen Saturation
+<iframe src= "spatial_do_sat_plot_summer.html" width="100%" height="600px" style="border:none;"></iframe>
+
+### Specific Conductance
+<iframe src= "spatial_cond_plot_summer.html" width="100%" height="600px" style="border:none;"></iframe>
+
+### E. Coli
+<iframe src= "spatial_ecoli_plot_summer.html" width="100%" height="600px" style="border:none;"></iframe>

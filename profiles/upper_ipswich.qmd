@@ -1,0 +1,138 @@
+---
+title: "Upper Ipswich"
+toc: TRUE
+css: styles.css
+---
+
+The Upper Ipswich analysis subwatershed represents the furthest upstream portion and headwaters of the Ipswich River. Key tributaries in this section include Maple Meadow Brook and Lubbers Brook in Wilmington MA. Martins Pond and Martins Brook are other feature sites included in the upper portion of the Ipswich River. This segment zooms in on towns located towards the beginnings of the river including Wilmington, Reading, and North Reading.  
+
+## Overview
+
+::: {.grid}
+::: {.g-col-12 .g-col-8}
+
+![](martins_brook.jpg){width=95% fig-align="center"}
+<div class="photo-credit">
+
+Photo: Ipswich River Watershed Association —
+[Martins Brook @ Wilmington, MA (2023)]
+
+</div>
+:::
+
+::: {.g-col-12 .g-col-4}
+
+### Snapshot
+- Monitoring Sites: 15
+- Major Tributaries: Martins Brook, Maple Meadow Brook, Lubbers Brook
+- Monitoring Period: 2022 - 2026
+
+:::
+
+:::
+
+## Key Features 
+
+- **Upper Ipswich River:** Headwater and upstream mainstem monitoring locations
+- **Tributaries:** Includes smaller headwater streams and tributaries contributing to the upper river
+- **Freshwater system:** Primarily freshwater, with little to no tidal influence
+- **Wetlands:** Headwater wetlands, forested wetlands, and riparian areas
+- **Land use:** Mix of forested, residential, agricultural, and developed areas
+- **Monitoring:** Long-term water-quality and streamflow monitoring locations
+
+## Sites Included
+
+<iframe
+  src="upper_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+::: {.g-col-12 .g-col-lg-6}
+### River Health Summary
+*River health classifications are described at the end of this webpage.*
+
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Upper Ipswich Health Score</div>
+<div class="health-number">58</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **91** |
+| Dissolved Oxygen | **52** |
+| Dissolved Oxygen Saturation | **50** |
+| Specific Conductance | **42** |
+| E. coli | **57** |
+
+::: {.health-takeaway}
+**Key Takeaway** The Upper Ipswich region has a lower overall health score and may feature more areas of concern. The overall score was primarily driven down by low dissolved oxygen, low dissolved oxygen saturation, and low conductivity scores, indicating this region may be one of concern. 
+:::
+:::
+
+## Featured Sites
+
+### Maple Meadow Brook (MMB)
+
+:::{ .grid}
+
+::: {.g-col-12 .g-col-6}
+
+![](maple_meadow_brook.jpg){width=90% fig-align="center"}
+
+<div class="photo-credit">
+
+Photo: Photo: David S. Armstrong, U.S. Geological Survey (USGS), 2018. Public domain.
+[Maple Meadow Brook](https://www.usgs.gov/media/images/collecting-a-water-quality-sample)
+
+</div>
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+### Site Characteristics
+
+|Characteristic|Value|
+|---|---|
+|Site ID| MMB |
+|Water Body| Maple Meadow Brook |
+|Analysis Subwatershed| Upper Ipswich |
+|Area| 4.04 sq. mi |
+|% Impervious Cover| 20.4 |
+|Years| 5 (2022-2026) |
+|Samples| 109 |
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+## Maple Meadow Brook Health
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Maple Meadow Brook Health Score</div>
+<div class="health-number">43</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **93** |
+| Dissolved Oxygen | **17** |
+| Dissolved Oxygen Saturation | **31** |
+| Specific Conductance | **38** |
+| E. coli | **36** |
+
+::: {.health-takeaway}
+**Key Takeaway** Maple Meadow Brook, an important tributary of the Ipswich River recieved one of the lowest overall health scores of featured sites. This was driven by extremely low dissolved oxgen, do saturation, conductivity, and e. ecoli scores.  
+:::
+

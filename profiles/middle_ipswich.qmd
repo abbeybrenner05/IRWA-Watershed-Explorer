@@ -1,0 +1,160 @@
+---
+title: "Middle Ipswich"
+toc: TRUE
+css: styles.css
+---
+
+The Middle Ipswich profile represents the central portion of the Ipswich River and combines monitoring locations the subwatersheds of Middle Ipswich and Fish Brook. 
+
+
+## Overview
+
+::: {.grid}
+::: {.g-col-12 .g-col-8}
+
+![](Middle_Ipswich_Photo.jpg){width=95% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Photo: Ipswich River Watershed Association —
+[Middle Ipswich River @ Middleton, MA]
+
+</div>
+:::
+
+::: {.g-col-12 .g-col-4}
+
+### Snapshot
+
+- **Monitoring Sites:** 15
+- **Major Tributary:** Fish Brook
+- **Monitoring Period:** 2022–2026
+
+:::
+:::
+
+## Key Features
+
+- **Middle Ipswich River:** Mainstem monitoring locations through the central portion of the watershed
+- **Tributaries:** Multiple tributaries contributing flow and water quality to the Ipswich River
+- **Freshwater system:** Predominantly freshwater, with increasing downstream influence
+- **Wetlands:** Extensive riparian and wetland areas along the river and tributaries
+- **Land use:** Greater mixture of residential and developed land alongside forest and wetland areas
+- **Monitoring:** Multiple sites allowing comparison of conditions along the river
+
+**Focus:** Changes in water quality along the mainstem, tributary influences, seasonal patterns, and relationships among water-quality parameters.
+
+Information found at: [IRWA Action Plan](https://www.mass.gov/files/2017-07/Ipswich%20River%20Watershed%20Action%20Plan.pdf)
+
+
+## Sites Included
+
+# Middle Ipswich
+<iframe
+  src="middle_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+# Fish Brook
+<iframe
+  src="fish_brook_sites.html"
+  width="100%"
+  height="500px"
+  style="border:none;">
+</iframe>
+
+::: {.g-col-12 .g-col-lg-6}
+
+### River Health Summary
+## Middle Ipswich
+*River health classifications are described at the end of this webpage.*
+
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Lower Ipswich Health Score</div>
+<div class="health-number">69</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **91** |
+| Dissolved Oxygen | **63** |
+| Dissolved Oxygen Saturation | **58** |
+| Specific Conductance | **49** |
+| E. coli | **83** |
+
+::: {.health-takeaway}
+**Key Takeaway** For the Middle Ipswich subwatershed, temperature had the highest overall score while dissolved oxygen saturation and specific conductance contributed to lowering the score. Overall, the conditions appear moderate. 
+:::
+
+## Featured Site
+
+### Fish Brook (FB-MR)
+
+:::{ .grid}
+
+::: {.g-col-12 .g-col-6}
+
+![](fish_brook.jpg){width=90% fig-align="center"}
+
+<div class="photo-credit"> 
+
+Abbey Brenner - [Fish Brook]
+
+</div>
+
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+
+
+### Site Characteristics
+
+|Characteristic|Value|
+|---|---|
+|Site ID| FB-MR |
+|Water Body| Fish Brook |
+|Subwatershed| Fish Brook |
+|Drainage Area| 12.9 sq. mi |
+|% Impervious Cover| 7.2 |
+|Years| 2 (2023-2024) |
+|Samples| 28 |
+
+:::
+
+:::
+
+## Fish Brook Health
+<div class="health-summary">
+
+<div class="health-overall">
+<div class="health-label">Fish Brook Health Score</div>
+<div class="health-number">82</div>
+<div class="health-out-of">out of 100</div>
+</div>
+
+</div>
+
+| Indicator | Health Score |
+|---|:---:|
+| Water Temperature | **91** |
+| Dissolved Oxygen | **86** |
+| Dissolved Oxygen Saturation | **75** |
+| Specific Conductance | **82** |
+| E. coli | **79** |
+
+::: {.health-takeaway}
+**Key Takeaway** Fish Brook had a higher river health score in comparison to the general Middle Ipswich, driven primarily by higher dissolved oxygen, DO saturation, and conductivity scores. 
+:::
+:::
+
+
+
+
+

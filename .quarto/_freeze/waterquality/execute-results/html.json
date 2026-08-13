@@ -1,0 +1,17 @@
+{
+  "hash": "1f8579e525459bf587cf26457c0807de",
+  "result": {
+    "engine": "knitr",
+    "markdown": "title: \"Water Quality Analysis\"\npage-layout: full\n---\n\n## <b>Interactive Water Quality Plots</b>\n## These interactive plots explore seasonal and spatial trends in water quality parameters including temperature, dissolved oxygen, and specific conductance. Statistical analyses can be found on another page.\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](waterquality_files/figure-html/Overall Seasonal Temperature-1.png){width=672}\n:::\n:::\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](waterquality_files/figure-html/Yearly Temperature Trends-1.png){width=672}\n:::\n:::\n",
+    "supporting": [
+      "waterquality_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

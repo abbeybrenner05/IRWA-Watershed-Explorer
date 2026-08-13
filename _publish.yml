@@ -1,0 +1,4 @@
+- source: project
+  posit-connect-cloud:
+    - id: 019fec3d-f32d-c1d3-0766-927c920e90f0
+      url: https://connect.posit.cloud/abbeybrenner/content/019fec3d-f32d-c1d3-0766-927c920e90f0

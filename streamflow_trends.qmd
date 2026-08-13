@@ -1,0 +1,9 @@
+---
+title: ""
+page-layout: full
+---
+
+# <b> Streamflow </b>
+This interactive plot explores streamflow from USGS gauge data over time, faceted by respective gauges. Streamflow is plotted on a log scale for clean visualization due to the magnitude of change often seen in discharge measurements. 
+
+<iframe src="flow_plot.html" width="100%" height="550px" style="border:none;"></iframe>

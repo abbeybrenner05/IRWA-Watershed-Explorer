@@ -1,0 +1,52 @@
+---
+title: "Ipswich River Watershed Explorer"
+page-layout: full
+toc: false
+---
+
+![](IRWA Photo.jpg){width=95% fig-align="center"}
+
+<div class="photo-credit">
+
+Photo: Ipswich River Watershed Association —
+[Ipswich River at Lynn Woods](https://www.ipswichriver.org/08/27/drinking-water-wildlife-and-photography-at-lynn-woods/)
+
+
+## Welcome
+
+This website allows users to explore water quality dynamics and streamflow data patterns throughout the Ipswich River Watershed. Key features include an interactive monitoring location map containing watershed boundaries, names of key tributaries and smaller streams, and interactive site profile popups. Other exploratory pages center around data visualization and analysis, exploring seasonal and temporal trends in parameters including water temperature, dissolved oxygen, conductivity, etc. To dive further in depth, streamflow data obtained from continuous monitoring locations established through the U.S Geological Survery (USGS) were downloaded and matched to nearby monitoring sites to explore possible relationships between streamflow and water quality. 
+
+
+# Users can...
+- Monitoring locations w/ site profiles
+- Seasonal water quality trends
+- Differences among subwatersheds
+- Relationships between streamflow, precipitation, and water quality parameters
+
+# Guiding Questions
+Users are encouraged to consider these guiding questions when exploring the webpage...
+- What parts of the watershed are most vulnerable to degraded water quality, and how does river health comapre across sites?
+- When is the watershed most vulnerable to degraded water quality throughout the year?
+- How are water quality metrics interrelated and how do they respond to changes in streamflow or concerning low flow conditions?
+
+### 🗺 Explore the Watershed
+
+This section is focused on exploring vulnerability to poor water quality across the watershed and includes an interactive map with monitoring site locations, watershed boundaries, major rivers and streams, and a guide for visualizing water quality conditions geographically. Dive in depth with subwatershed profiles, or take a look at the key findings page to quickly see which subwatersheds and sites are most vulnerable v.s healthy. 
+
+<a class="btn btn-primary" href="explore.html">
+Explore →
+</a>
+
+### Explore Trends and Seasonal Patterns
+This page is dedicated to exploring trends over time throughout the watershed. The primary focus is defining water quality concerns through time, including increased vulnerability to degredation in the summer months. 
+
+<a class = "btn btn-primary" href = "water_quality.html" >
+Water Quality → 
+</a>
+
+### Explore Stream Flow
+This portion of the website takes a closer look at streamflow conditions for 3 USGS discharge gauges situated within the watershed. Check out underlying trends and key relationships between streamflow and water quality. 
+
+<a class = "btn btn-primary" href = "streamflow.html" >
+Stream Flow → 
+</a>

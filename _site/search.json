@@ -1,0 +1,423 @@
+[
+  {
+    "objectID": "water_quality.html",
+    "href": "water_quality.html",
+    "title": "Water Quality Analysis",
+    "section": "",
+    "text": "Water quality is monitored via the Ipswich River Watershed Association by both staff and volunteers. Biweekly monitoring of major sites and tributaries throughout the watershed is funded in its majority by the MA Department of Environmental Protection. Riverwatch monitoring is another kind of water quality evaluation conducted by skilled and passionate volunteers. Here, these data are combined and visualized to examine various water quality parameters including temperature, dissolved oxygen levels, dissolved oxygen saturation, and conductivity, each of which play a critical role in influencing biotic conditions and aquatic habitat quality. The major focus of this page is overviewing trends over time, seasonal distributions, spatial comparisons, and relationships between water quality metrics and streamflow.\nClick here below to investigate various interactive visualizations."
+  },
+  {
+    "objectID": "water_quality.html#explore-the-data",
+    "href": "water_quality.html#explore-the-data",
+    "title": "Water Quality Analysis",
+    "section": "Explore the Data",
+    "text": "Explore the Data\n\n\nTrends\nExplore monthly and yearly changes in water temperature, dissolved oxygen, conductivity, and ecoli.\n\n\nSeasonal Patterns\nExplore seasonal variation in water quality parameters and year-year trends in these patterns.\n\n\nSpatial Comparisons\nExplore how water quality varies amongst the subwatersheds of the Ipswich River, from upper to middle to lower, as well as the Parker River subsection, and Essex Bay. Also here, view a quick summary statistics table.\n\n\nRelationships\nExplore covariation between variables including relationships such as those well studied, like the correlation between increasing temperature and decreasing dissolved oxygen levels."
+  },
+  {
+    "objectID": "streamflow_trends.html",
+    "href": "streamflow_trends.html",
+    "title": " Streamflow ",
+    "section": "",
+    "text": "Streamflow \nThis interactive plot explores streamflow from USGS gauge data over time, faceted by respective gauges. Streamflow is plotted on a log scale for clean visualization due to the magnitude of change often seen in discharge measurements."
+  },
+  {
+    "objectID": "streamflow.html",
+    "href": "streamflow.html",
+    "title": "Streamflow Analysis",
+    "section": "",
+    "text": "Streamflow is measured both directly through IRWA staff, and through utilizing nearby U.S Geological Survey gauges which measure daily streaflow in cubic feet per second (CFS). There are 3 major gauges used by IRWA, which are the Ipswich gauge in Ipswich, MA, the South Middleton Ipswich River Gauge, and the Parker River gauge in Byfield, MA. The major site monitored through IRWA directly is Fish Brook at Mill Road in Boxford, MA.\nClick here below to investigate various interactive visualizations."
+  },
+  {
+    "objectID": "streamflow.html#explore-the-data",
+    "href": "streamflow.html#explore-the-data",
+    "title": "Streamflow Analysis",
+    "section": "Explore the Data",
+    "text": "Explore the Data\n\n\n Streamflow Trends → \nVisualize daily streamflow data over time.\n\n\n Streamflow Relationships→ \nExplore relationships between streamflow and water quality, with featured statistical analyses."
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html",
+    "href": "profiles/upper_ipswich.html",
+    "title": "Upper Ipswich",
+    "section": "",
+    "text": "The Upper Ipswich analysis subwatershed represents the furthest upstream portion and headwaters of the Ipswich River. Key tributaries in this section include Maple Meadow Brook and Lubbers Brook in Wilmington MA. Martins Pond and Martins Brook are other feature sites included in the upper portion of the Ipswich River. This segment zooms in on towns located towards the beginnings of the river including Wilmington, Reading, and North Reading.",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html#overview",
+    "href": "profiles/upper_ipswich.html#overview",
+    "title": "Upper Ipswich",
+    "section": "Overview",
+    "text": "Overview\n\n\n\n\nPhoto: Ipswich River Watershed Association — [Martins Brook @ Wilmington, MA (2023)]\n\n\n\nSnapshot\n\nMonitoring Sites: 15\nMajor Tributaries: Martins Brook, Maple Meadow Brook, Lubbers Brook\nMonitoring Period: 2022 - 2026",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html#key-features",
+    "href": "profiles/upper_ipswich.html#key-features",
+    "title": "Upper Ipswich",
+    "section": "Key Features",
+    "text": "Key Features\n\nUpper Ipswich River: Headwater and upstream mainstem monitoring locations\nTributaries: Includes smaller headwater streams and tributaries contributing to the upper river\nFreshwater system: Primarily freshwater, with little to no tidal influence\nWetlands: Headwater wetlands, forested wetlands, and riparian areas\nLand use: Mix of forested, residential, agricultural, and developed areas\nMonitoring: Long-term water-quality and streamflow monitoring locations",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html#sites-included",
+    "href": "profiles/upper_ipswich.html#sites-included",
+    "title": "Upper Ipswich",
+    "section": "Sites Included",
+    "text": "Sites Included\n\n\n\nRiver Health Summary\nRiver health classifications are described at the end of this webpage.\n\n\n\nUpper Ipswich Health Score\n\n\n58\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n91\n\n\nDissolved Oxygen\n52\n\n\nDissolved Oxygen Saturation\n50\n\n\nSpecific Conductance\n42\n\n\nE. coli\n57\n\n\n\n\nKey Takeaway The Upper Ipswich region has a lower overall health score and may feature more areas of concern. The overall score was primarily driven down by low dissolved oxygen, low dissolved oxygen saturation, and low conductivity scores, indicating this region may be one of concern.",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html#featured-sites",
+    "href": "profiles/upper_ipswich.html#featured-sites",
+    "title": "Upper Ipswich",
+    "section": "Featured Sites",
+    "text": "Featured Sites\n\nMaple Meadow Brook (MMB)\n\n\n\n\n\n\n\n\nPhoto: Photo: David S. Armstrong, U.S. Geological Survey (USGS), 2018. Public domain. Maple Meadow Brook\n\n\n\nSite Characteristics\n\n\n\nCharacteristic\nValue\n\n\n\n\nSite ID\nMMB\n\n\nWater Body\nMaple Meadow Brook\n\n\nAnalysis Subwatershed\nUpper Ipswich\n\n\nArea\n4.04 sq. mi\n\n\n% Impervious Cover\n20.4\n\n\nYears\n5 (2022-2026)\n\n\nSamples\n109\n\n\n\n\n\nMaple Meadow Brook Health\n\n\n\nMaple Meadow Brook Health Score\n\n\n43\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n93\n\n\nDissolved Oxygen\n17\n\n\nDissolved Oxygen Saturation\n31\n\n\nSpecific Conductance\n38\n\n\nE. coli\n36\n\n\n\n\nKey Takeaway Maple Meadow Brook, an important tributary of the Ipswich River recieved one of the lowest overall health scores of featured sites. This was driven by extremely low dissolved oxgen, do saturation, conductivity, and e. ecoli scores.",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/upper_ipswich.html#maple-meadow-brook-health",
+    "href": "profiles/upper_ipswich.html#maple-meadow-brook-health",
+    "title": "Upper Ipswich",
+    "section": "Maple Meadow Brook Health",
+    "text": "Maple Meadow Brook Health\n\n\n\nMaple Meadow Brook Health Score\n\n\n43\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n93\n\n\nDissolved Oxygen\n17\n\n\nDissolved Oxygen Saturation\n31\n\n\nSpecific Conductance\n38\n\n\nE. coli\n36\n\n\n\n\nKey Takeaway Maple Meadow Brook, an important tributary of the Ipswich River recieved one of the lowest overall health scores of featured sites. This was driven by extremely low dissolved oxgen, do saturation, conductivity, and e. ecoli scores.",
+    "crumbs": [
+      "Home",
+      "Upper Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html",
+    "href": "profiles/parker_river.html",
+    "title": "Parker River",
+    "section": "",
+    "text": "The Parker River profile combines the subwatersheds of the Parker River Headwaters and Parker River Outlet.",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#overview",
+    "href": "profiles/parker_river.html#overview",
+    "title": "Parker River",
+    "section": "Overview",
+    "text": "Overview\n\n\n\n\n\n\n\n\nPhoto: Ipswich River Watershed Association — [Parker River Refuge]\n\n\n\nSnapshot\n\nMonitoring Sites: 22\nMajor Tributaries: Mill River, Little River\nMonitoring Period: 2022 - 2026",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#key-features",
+    "href": "profiles/parker_river.html#key-features",
+    "title": "Parker River",
+    "section": "Key Features",
+    "text": "Key Features\n\nParker River: Mainstem monitoring sites, including PR09–PR11\nTributaries: Little River, Mill River, Ox Pasture Brook, and Penn Brook\nTidal influence: Lower Parker River sites are influenced by tidal conditions\nWetlands: Extensive freshwater and coastal wetland areas\nLand use: Mix of residential, agricultural, forested, and wetland landscapes\nMonitoring: Multiple long-term water-quality monitoring locations",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#sites-included",
+    "href": "profiles/parker_river.html#sites-included",
+    "title": "Parker River",
+    "section": "Sites Included",
+    "text": "Sites Included",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#headwaters-1",
+    "href": "profiles/parker_river.html#headwaters-1",
+    "title": "Parker River",
+    "section": "Headwaters",
+    "text": "Headwaters\n\n\n\nParker River Headwaters Health Score\n\n\n71\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n88\n\n\nDissolved Oxygen\n74\n\n\nDissolved Oxygen Saturation\n71\n\n\nSpecific Conductance\n83\n\n\nE. coli\n38\n\n\n\n\nKey Takeaway The Parker River Headwaters recieved a moderate overall health score, with the main driver decreasing the score being bacteria concerns.",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#outlet-1",
+    "href": "profiles/parker_river.html#outlet-1",
+    "title": "Parker River",
+    "section": "Outlet",
+    "text": "Outlet\n\n\n\nParker River Outlet Health Score\n\n\n67\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n88\n\n\nDissolved Oxygen\n73\n\n\nDissolved Oxygen Saturation\n70\n\n\nSpecific Conductance\n58\n\n\nE. coli\n45\n\n\n\n\nKey Takeaway The Parker River Outlet seems to behave similarly to the Parker Headwaters, with a moderate overall score and lower conductivity and bacteria scores.",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#featured-site",
+    "href": "profiles/parker_river.html#featured-site",
+    "title": "Parker River",
+    "section": "Featured Site",
+    "text": "Featured Site\n\nParker River (PR11)\n\n\n\n\n\n\n\n\nPhoto: Botteville: Downstream Parker River from Rt. 1\n\n\n\nSite Characteristics\n\n\n\nCharacteristic\nValue\n\n\n\n\nSite ID\nPR11\n\n\nWater Body\nParker River Outlet\n\n\nSubwatershed\nParker River\n\n\n% Impervious Cover\n21.5\n\n\nYears\n4 (2022-2026)\n\n\nSamples\n40",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/parker_river.html#newbury-town-landing",
+    "href": "profiles/parker_river.html#newbury-town-landing",
+    "title": "Parker River",
+    "section": "Newbury Town Landing",
+    "text": "Newbury Town Landing\n\n\n\nParker River, Newbury Town Landing Health Score\n\n\n75\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n85\n\n\nDissolved Oxygen\n74\n\n\nDissolved Oxygen Saturation\n69\n\n\nSpecific Conductance\nN/A\n\n\nE. coli\n74\n\n\n\n\nKey Takeaway PR11 had a moderate score, conductivity was excluded due to the tidal nature of the site skewing values lower.",
+    "crumbs": [
+      "Home",
+      "Parker River"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html",
+    "href": "profiles/lower_ipswich.html",
+    "title": "Lower Ipswich",
+    "section": "",
+    "text": "The Lower Ipswich profile represents the downstream portion of the Ipswich River, leading eventually to where the river empties into the Plum Island Sound. One key feature of this portion of the river is the long-standing Ipswich Mills Dam, currently going through a lengthy permitting process for the beginning stages of removal. Controversy around this restoration project is high, but the environmental benefits towards ecosystem restoration and resiliency are clear. Find the Ipswich Mills Dam website for more information. This profile also includes the subwatershed for Howlett Brook. Ipswich Mills Dam Information",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#overview",
+    "href": "profiles/lower_ipswich.html#overview",
+    "title": "Lower Ipswich",
+    "section": "Overview",
+    "text": "Overview\n\n\n\n\nPhoto: Ipswich River Watershed Association — [Ipswich Mills Dam]\n\n\n\nSnapshot\n\nMonitoring Sites: 17\nMajor Tributaries: Miles River\nSmaller Tributaries: Black Brook, Gravelly Brook, Kimball Brook\nMonitoring Period: 2022 - 2026",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#key-features",
+    "href": "profiles/lower_ipswich.html#key-features",
+    "title": "Lower Ipswich",
+    "section": "Key Features",
+    "text": "Key Features\n\nLower Ipswich River: Downstream mainstem sites approaching the estuary\nTidal influence: Increasing tidal influence toward the lower river and estuary\nTributaries: Includes downstream tributaries and smaller contributing streams\nWetlands: Extensive freshwater and coastal wetlands, marshes, and estuarine habitat\nLand use: Mix of developed areas, conservation land, wetlands, and coastal landscapes. Includes examples of anthropogenic influence and features such as Ipswich Mills Dam and Willowdale Dam.\nMonitoring: Sites capturing the transition from freshwater river to tidally influenced environments",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#sites-included",
+    "href": "profiles/lower_ipswich.html#sites-included",
+    "title": "Lower Ipswich",
+    "section": "Sites Included",
+    "text": "Sites Included\n\nLower Ipswich\n\n\n\n\nHowlett Brook\n\n\n\n\n\nRiver Health Summary\n\n\nLower Ipswich\nRiver health classifications are described at the end of this webpage.\n\n\n\nLower Ipswich Health Score\n\n\n68\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n91\n\n\nDissolved Oxygen\n68\n\n\nDissolved Oxygen Saturation\n62\n\n\nSpecific Conductance\n66\n\n\nE. coli\n54\n\n\n\n\nKey Takeaway For the Lower Ipswich subwatershed, temperature had the highest overall score while dissolved oxygen and specific conductance contributed to lowering the score. Overall, the conditions appear moderate.\n\n\n\n\nPhoto: Alison Colby-Campbell — Howlett Brook Fish Ladder\n\n\n\n\nHowlett Brook Health Summary\n\n\n\nHowlett Brook Health Score\n\n\n74\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n87\n\n\nDissolved Oxygen\n79\n\n\nDissolved Oxygen Saturation\n68\n\n\nSpecific Conductance\n74\n\n\nE. coli\n63\n\n\n\n\nKey Takeaway Howlett Brook also showed the highest score for temperature, although slightly lower than the broader Lower Ipswich Region. The final score was just slightly higher which could be due to the slightly elevated dissolved oxygen and do saturation scores.\n\n\n\nFeatured Sites\n\nMiles River at Rt. 1A (MR-1A)\n\n\n\n\n\n\n\n\nPhoto: Ipswich Town Wharf — Historic Ipswich\n\n\n\nSite Characteristics\n\n\n\nCharacteristic\nValue\n\n\n\n\nSite ID\nMR-1A\n\n\nWater Body\nMiles River\n\n\nAnalysis Subwatershed\nLower Ipswich\n\n\n% Impervious Cover\n9.9\n\n\nYears\n5 (2022-2026)\n\n\nSamples\n110\n\n\n\n\n\n\n\n\nMiles River @ Rt. 1A Health Summary\n\n\n\nMiles River @ 1A Health Score\n\n\n60\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n92\n\n\nDissolved Oxygen\n41\n\n\nDissolved Oxygen Saturation\n37\n\n\nSpecific Conductance\n70\n\n\nE. coli\n58\n\n\n\n\nKey Takeaway While this Miles River site scored similarly to the overall subwawtershed region in regards to temperature, the overall score was driven much lower by decreased dissolved oxygen, do saturation, and conductivity scores indicating that this site may be facing more stress on aquatic conditions.",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#lower-ipswich-1",
+    "href": "profiles/lower_ipswich.html#lower-ipswich-1",
+    "title": "Lower Ipswich",
+    "section": "Lower Ipswich",
+    "text": "Lower Ipswich\nRiver health classifications are described at the end of this webpage.\n\n\n\nLower Ipswich Health Score\n\n\n68\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n91\n\n\nDissolved Oxygen\n68\n\n\nDissolved Oxygen Saturation\n62\n\n\nSpecific Conductance\n66\n\n\nE. coli\n54\n\n\n\n\nKey Takeaway For the Lower Ipswich subwatershed, temperature had the highest overall score while dissolved oxygen and specific conductance contributed to lowering the score. Overall, the conditions appear moderate.\n\n\n\n\nPhoto: Alison Colby-Campbell — Howlett Brook Fish Ladder",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#howlett-brook-health-summary",
+    "href": "profiles/lower_ipswich.html#howlett-brook-health-summary",
+    "title": "Lower Ipswich",
+    "section": "Howlett Brook Health Summary",
+    "text": "Howlett Brook Health Summary\n\n\n\nHowlett Brook Health Score\n\n\n74\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n87\n\n\nDissolved Oxygen\n79\n\n\nDissolved Oxygen Saturation\n68\n\n\nSpecific Conductance\n74\n\n\nE. coli\n63\n\n\n\n\nKey Takeaway Howlett Brook also showed the highest score for temperature, although slightly lower than the broader Lower Ipswich Region. The final score was just slightly higher which could be due to the slightly elevated dissolved oxygen and do saturation scores.",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#featured-sites",
+    "href": "profiles/lower_ipswich.html#featured-sites",
+    "title": "Lower Ipswich",
+    "section": "Featured Sites",
+    "text": "Featured Sites\n\nMiles River at Rt. 1A (MR-1A)\n\n\n\n\n\n\n\n\nPhoto: Ipswich Town Wharf — Historic Ipswich\n\n\n\nSite Characteristics\n\n\n\nCharacteristic\nValue\n\n\n\n\nSite ID\nMR-1A\n\n\nWater Body\nMiles River\n\n\nAnalysis Subwatershed\nLower Ipswich\n\n\n% Impervious Cover\n9.9\n\n\nYears\n5 (2022-2026)\n\n\nSamples\n110",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/lower_ipswich.html#miles-river-rt.-1a-health-summary",
+    "href": "profiles/lower_ipswich.html#miles-river-rt.-1a-health-summary",
+    "title": "Lower Ipswich",
+    "section": "Miles River @ Rt. 1A Health Summary",
+    "text": "Miles River @ Rt. 1A Health Summary\n\n\n\nMiles River @ 1A Health Score\n\n\n60\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n92\n\n\nDissolved Oxygen\n41\n\n\nDissolved Oxygen Saturation\n37\n\n\nSpecific Conductance\n70\n\n\nE. coli\n58\n\n\n\n\nKey Takeaway While this Miles River site scored similarly to the overall subwawtershed region in regards to temperature, the overall score was driven much lower by decreased dissolved oxygen, do saturation, and conductivity scores indicating that this site may be facing more stress on aquatic conditions.",
+    "crumbs": [
+      "Home",
+      "Lower Ipswich"
+    ]
+  },
+  {
+    "objectID": "findings.html",
+    "href": "findings.html",
+    "title": "RHI",
+    "section": "",
+    "text": "The River Health Index summarizes multiple water-quality indicators on a common 0–100 scale to provide a simple overview of conditions across monitoring sites and subwatersheds.\nThe index includes water temperature, dissolved oxygen, dissolved oxygen saturation, specific conductance, E. coli, and chloride. Each observation is converted to a health score, with higher scores representing more favorable conditions.\n\n\n\n\n1. Score Convert each water-quality measurement to a score from 0–100.\n\n\n2. Average Average observations to calculate a score for each water-quality indicator.\n\n\n3. Combine Combine indicator scores to calculate an overall River Health Score.\n\n\n\n\n\nEach parameter is assigned a 100-point benchmark representing favorable conditions and a 60-point reference threshold. Values between these benchmarks are scored using linear interpolation, meaning that scores change gradually as conditions approach the reference threshold.\nFor measurements that extend beyond the reference threshold, scores continue to decline at the same linear rate, with a minimum possible score of 0.\n\n\n\nIndicator\n100-point benchmark\n60-point reference\n\n\n\n\nWater Temperature\n≤ 15°C\n28.5°C\n\n\nDissolved Oxygen\n≥ 9 mg/L\n5 mg/L\n\n\nDissolved Oxygen Saturation\n≥ 108%\n60%\n\n\nSpecific Conductance\n≤ 150 µS/cm\n500 µS/cm\n\n\nE. coli\n≤ 65\n235\n\n\nChloride\n≤ 20 mg/L\n230 mg/L\n\n\n\n\n\n\nFor each monitoring location, scores from individual observations are averaged for each water-quality indicator. The resulting indicator scores are then given equal weight and averaged to calculate the overall River Health Score.\nFor example:\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n88\n\n\nDissolved Oxygen\n79\n\n\nDissolved Oxygen Saturation\n68\n\n\nSpecific Conductance\n75\n\n\nE. coli\n76\n\n\nOverall River Health\n77\n\n\n\nA higher overall score indicates that measured conditions generally fall closer to the favorable benchmarks. A lower score indicates that one or more water-quality indicators more frequently depart from those conditions.\n\n\n\n\n\n\nNoteInterpreting the Index\n\n\n\nThe River Health Index is intended as a screening and communication tool, not a regulatory assessment. The overall score provides a useful summary of multiple water-quality indicators, but the individual parameter scores should also be considered to understand what is driving conditions at a site or within a subwatershed.\nScores may also be influenced by differences in sampling frequency, data availability, and natural variation among monitoring locations."
+  },
+  {
+    "objectID": "findings.html#understanding-the-river-health-index",
+    "href": "findings.html#understanding-the-river-health-index",
+    "title": "RHI",
+    "section": "",
+    "text": "The River Health Index summarizes multiple water-quality indicators on a common 0–100 scale to provide a simple overview of conditions across monitoring sites and subwatersheds.\nThe index includes water temperature, dissolved oxygen, dissolved oxygen saturation, specific conductance, E. coli, and chloride. Each observation is converted to a health score, with higher scores representing more favorable conditions.\n\n\n\n\n1. Score Convert each water-quality measurement to a score from 0–100.\n\n\n2. Average Average observations to calculate a score for each water-quality indicator.\n\n\n3. Combine Combine indicator scores to calculate an overall River Health Score.\n\n\n\n\n\nEach parameter is assigned a 100-point benchmark representing favorable conditions and a 60-point reference threshold. Values between these benchmarks are scored using linear interpolation, meaning that scores change gradually as conditions approach the reference threshold.\nFor measurements that extend beyond the reference threshold, scores continue to decline at the same linear rate, with a minimum possible score of 0.\n\n\n\nIndicator\n100-point benchmark\n60-point reference\n\n\n\n\nWater Temperature\n≤ 15°C\n28.5°C\n\n\nDissolved Oxygen\n≥ 9 mg/L\n5 mg/L\n\n\nDissolved Oxygen Saturation\n≥ 108%\n60%\n\n\nSpecific Conductance\n≤ 150 µS/cm\n500 µS/cm\n\n\nE. coli\n≤ 65\n235\n\n\nChloride\n≤ 20 mg/L\n230 mg/L\n\n\n\n\n\n\nFor each monitoring location, scores from individual observations are averaged for each water-quality indicator. The resulting indicator scores are then given equal weight and averaged to calculate the overall River Health Score.\nFor example:\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n88\n\n\nDissolved Oxygen\n79\n\n\nDissolved Oxygen Saturation\n68\n\n\nSpecific Conductance\n75\n\n\nE. coli\n76\n\n\nOverall River Health\n77\n\n\n\nA higher overall score indicates that measured conditions generally fall closer to the favorable benchmarks. A lower score indicates that one or more water-quality indicators more frequently depart from those conditions.\n\n\n\n\n\n\nNoteInterpreting the Index\n\n\n\nThe River Health Index is intended as a screening and communication tool, not a regulatory assessment. The overall score provides a useful summary of multiple water-quality indicators, but the individual parameter scores should also be considered to understand what is driving conditions at a site or within a subwatershed.\nScores may also be influenced by differences in sampling frequency, data availability, and natural variation among monitoring locations."
+  },
+  {
+    "objectID": "explore.html",
+    "href": "explore.html",
+    "title": "IRWA Watershed Explorer",
+    "section": "",
+    "text": "Explore water quality across the watershed. Select a parameter on the map to see how conditions vary among monitoring sites. Summer conditions are highlighted because this period often presents greater water-quality stress."
+  },
+  {
+    "objectID": "explore.html#explore-the-watershed",
+    "href": "explore.html#explore-the-watershed",
+    "title": "IRWA Watershed Explorer",
+    "section": "Explore the Watershed",
+    "text": "Explore the Watershed"
+  },
+  {
+    "objectID": "explore.html#summer-water-quality-snapshot",
+    "href": "explore.html#summer-water-quality-snapshot",
+    "title": "IRWA Watershed Explorer",
+    "section": "Summer Water-Quality Snapshot",
+    "text": "Summer Water-Quality Snapshot\nQuickly view the amount of sites where summer values fall outside of designated water quality thresholds.\n\n\n\n\nLow DO\n\n\n10\n\n\nSites below the selected summer dissolved oxygen threshold.\n\n\n\n\n\nHigh Temperature\n\n\n1\n\n\nSites above the selected temperature threshold.\n\n\n\n\n\nHigh Conductivity\n\n\n26\n\n\nSites showing elevated summer conductivity.\n\n\n\n\n\nElevated E. coli\n\n\n14\n\n\nSites above the selected bacteria threshold.\n\n\n\n\n\n\n\n\n\n\nNoteView sites flagged for low summer DO\n\n\n\n\n\n\nMMB\nIP00\nIP11\nBB\nIP18.5\nMR-LA\nMR-BR\nMR-1A\nPR02\nPB05\n\n\n\n\n\n\n\n\n\n\nNoteView sites flagged for high summer temperatures\n\n\n\n\n\n\nWC-CO\n\n\n\n\n\n\n\n\n\n\nNoteView sites flagged elevated summer conductivity\n\n\n\n\n\n\nWC-CO\nMMB\nIP00\nIP00.5\nIP01\nIP02\nMB-62\nMB-PS\nIP03\nIP3.5\nIP06\nIP08\nIP10\nIP11\nIP12\nIP13\nIP14\nIP16\nIP19A\nIP26\nBB20\nPR11\nLR12\nOPB18\nRR20\nLB\n\n\n\n\n\n\n\n\n\n\nNoteView sites flagged elevated E. Coli levels\n\n\n\n\n\n\nMMB\nIP00\nFB-MR\nMR-LA\nKB\nPR03\nPB04\nPB05\nBB20\n\n\n\n\n\n\nHow do Subwatersheds Compare?\nThe map provides site-level information about the average summer and concerning summer conditions. Take a look at these spatial boxplots to examine summer conditions from a subwatershed scale. Consider how summer temperature, dissolved oxygen, conductivity, and bacteria compare across portions of the watershed, pinpointing which larger regions may be more vulnerable.\n\n\nTemperatureDissolved OxygenDissolved Oxygen SaturationSpecific ConductanceE. Coli"
+  },
+  {
+    "objectID": "home.html#welcome",
+    "href": "home.html#welcome",
+    "title": "Ipswich River Watershed Explorer",
+    "section": "Welcome",
+    "text": "Welcome\nThis website allows users to explore water quality dynamics and streamflow data patterns throughout the Ipswich River Watershed. Key features include an interactive monitoring location map containing watershed boundaries, names of key tributaries and smaller streams, and interactive site profile popups. Other exploratory pages center around data visualization and analysis, exploring seasonal and temporal trends in parameters including water temperature, dissolved oxygen, conductivity, etc. To dive further in depth, streamflow data obtained from continuous monitoring locations established through the U.S Geological Survery (USGS) were downloaded and matched to nearby monitoring sites to explore possible relationships between streamflow and water quality."
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html",
+    "href": "profiles/middle_ipswich.html",
+    "title": "Middle Ipswich",
+    "section": "",
+    "text": "The Middle Ipswich profile represents the central portion of the Ipswich River and combines monitoring locations the subwatersheds of Middle Ipswich and Fish Brook.",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#overview",
+    "href": "profiles/middle_ipswich.html#overview",
+    "title": "Middle Ipswich",
+    "section": "Overview",
+    "text": "Overview\n\n\n\n\n\n\n\n\nPhoto: Ipswich River Watershed Association — [Middle Ipswich River @ Middleton, MA]\n\n\n\nSnapshot\n\nMonitoring Sites: 15\nMajor Tributary: Fish Brook\nMonitoring Period: 2022–2026",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#key-features",
+    "href": "profiles/middle_ipswich.html#key-features",
+    "title": "Middle Ipswich",
+    "section": "Key Features",
+    "text": "Key Features\n\nMiddle Ipswich River: Mainstem monitoring locations through the central portion of the watershed\nTributaries: Multiple tributaries contributing flow and water quality to the Ipswich River\nFreshwater system: Predominantly freshwater, with increasing downstream influence\nWetlands: Extensive riparian and wetland areas along the river and tributaries\nLand use: Greater mixture of residential and developed land alongside forest and wetland areas\nMonitoring: Multiple sites allowing comparison of conditions along the river\n\nFocus: Changes in water quality along the mainstem, tributary influences, seasonal patterns, and relationships among water-quality parameters.\nInformation found at: IRWA Action Plan",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#sites-included",
+    "href": "profiles/middle_ipswich.html#sites-included",
+    "title": "Middle Ipswich",
+    "section": "Sites Included",
+    "text": "Sites Included",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#middle-ipswich-1",
+    "href": "profiles/middle_ipswich.html#middle-ipswich-1",
+    "title": "Middle Ipswich",
+    "section": "Middle Ipswich",
+    "text": "Middle Ipswich\nRiver health classifications are described at the end of this webpage.\n\n\n\nLower Ipswich Health Score\n\n\n69\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n91\n\n\nDissolved Oxygen\n63\n\n\nDissolved Oxygen Saturation\n58\n\n\nSpecific Conductance\n49\n\n\nE. coli\n83\n\n\n\n\nKey Takeaway For the Middle Ipswich subwatershed, temperature had the highest overall score while dissolved oxygen saturation and specific conductance contributed to lowering the score. Overall, the conditions appear moderate.",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#featured-site",
+    "href": "profiles/middle_ipswich.html#featured-site",
+    "title": "Middle Ipswich",
+    "section": "Featured Site",
+    "text": "Featured Site\n\nFish Brook (FB-MR)\n\n\n\n\n\n\n\n\nAbbey Brenner - Fish Brook\n\n\n\nSite Characteristics\n\n\n\nCharacteristic\nValue\n\n\n\n\nSite ID\nFB-MR\n\n\nWater Body\nFish Brook\n\n\nSubwatershed\nFish Brook\n\n\nDrainage Area\n12.9 sq. mi\n\n\n% Impervious Cover\n7.2\n\n\nYears\n2 (2023-2024)\n\n\nSamples\n28",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/middle_ipswich.html#fish-brook-health",
+    "href": "profiles/middle_ipswich.html#fish-brook-health",
+    "title": "Middle Ipswich",
+    "section": "Fish Brook Health",
+    "text": "Fish Brook Health\n\n\n\nFish Brook Health Score\n\n\n82\n\n\nout of 100\n\n\n\n\n\n\nIndicator\nHealth Score\n\n\n\n\nWater Temperature\n91\n\n\nDissolved Oxygen\n86\n\n\nDissolved Oxygen Saturation\n75\n\n\nSpecific Conductance\n82\n\n\nE. coli\n79\n\n\n\n\nKey Takeaway Fish Brook had a higher river health score in comparison to the general Middle Ipswich, driven primarily by higher dissolved oxygen, DO saturation, and conductivity scores.",
+    "crumbs": [
+      "Home",
+      "Middle Ipswich"
+    ]
+  },
+  {
+    "objectID": "profiles/profiles.html",
+    "href": "profiles/profiles.html",
+    "title": "Overview",
+    "section": "",
+    "text": "These profiles summarize monitoring conditions within broader watershed groups used for this project. Some groups combine multiple HUC12 subwatersheds to create clearer geographic and monitoring units for analysis.\nSelect a watershed group from the sidebar to explore included monitoring sites, featured locations, watershed characteristics, water-quality summaries, and a river health index scoring card.\n\n\n\n\n\n\n\n\nPhoto: Ipswich River Watershed Association — [Scenic Ipswich River]",
+    "crumbs": [
+      "Home",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "spatial_comparison.html",
+    "href": "spatial_comparison.html",
+    "title": " Spatial Comparisons ",
+    "section": "",
+    "text": "Spatial Comparisons \nThese plots zoom in on spatial distributions across the watershed, comparing median, upper, and lower values of temperature, dissolved oxygen, and specific conductance across different subwatersheds. The subwatersheds were previously grouped into smaller subsections, known as the HUC12, however for clean visualization they were grouped here into slightly larger categories based on monitoring location.\n\nTemperatureDissolved OxygenDissolved Oxygen SaturationSpecific ConductanceE. Coli"
+  },
+  {
+    "objectID": "trends.html",
+    "href": "trends.html",
+    "title": "Water Quality",
+    "section": "",
+    "text": "Photo: Ipswich River Watershed Association — [Water Quality Sampling]\n\nExplore how water quality varies by month and seasonally to visualize the times of year where the watershed is most vulnerable to factors such as high temperatures, low dissolved oxygen, or high levels of pollution.\n\n\n Monthly Patterns \nExplore how water quality varies by month and seasonally to visualize the times of year where the watershed is most vulnerable to factors such as high temperatures, low dissolved oxygen, or high levels of pollution.\n\n\nTemperatureDissolved OxygenDissolved Oxygen SaturationSpecific ConductanceE. Coli\n\n\n\n\nWhat to Notice: Water temperatures follow a clear seasonal pattern, rising through spring and peaking during summer across the watershed. Monthly averages remain below the 28.5°C reference value, although summer temperatures vary among subwatersheds.\n\n\n\n\nWhat to Notice: Dissolved oxygen varies seasonally, with lower monthly averages occurring during warmer periods in several subwatersheds. Some monthly averages fall below the 5 mg/L reference value.\n\n\n\n\nWhat to Notice: Dissolved oxygen saturation changes throughout the year and differs among subwatersheds, indicating that oxygen conditions are not uniform across the watershed.\n\n\n\n\nWhat to Notice: Specific conductance differs substantially among subwatersheds, with some areas consistently showing higher values than others. These spatial differences appear stronger than a single, consistent watershed-wide seasonal pattern.\n\n\n\n\nWhat to Notice: E. coli concentrations are highly variable across months and subwatersheds, with elevated monthly medians occurring intermittently rather than following one consistent watershed-wide seasonal pattern.\n\n\n\n\n\n\n Seasonal Patterns \n\n\nTemperatureDissolved OxygenDissolved Oxygen SaturationSpecific ConductanceE. Coli\n\n\n\n\nWhat to Notice: Summer contains the highest and most variable temperature observations. Individual measurements can exceed 28.5°C even when monthly averages remain below the reference value, highlighting localized periods of thermal stress\n\n\n\n\nWhat to Notice: Low dissolved oxygen observations occur most notably during warmer conditions, with individual summer measurements falling well below 5 mg/L. Site-level observations therefore reveal periods of potential oxygen stress that may be less apparent from monthly averages alone.\n\n\n\n\nWhat to Notice: DO saturation varies considerably within seasons and among observations. The broad distributions reinforce the importance of examining individual sites alongside watershed-wide seasonal patterns.\n\n\n\n\nWhat to Notice: Conductivity measurements vary widely within seasons, suggesting that location and local watershed characteristics may be important drivers of observed conditions.\n\n\n\n\nWhat to Notice: E. coli measurements show substantial variability within seasons, including occasional high concentrations. This suggests that bacterial water quality may be influenced by shorter-term events and localized conditions rather than season alone\n\n\n\n\n```"
+  }
+]
